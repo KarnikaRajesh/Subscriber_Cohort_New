@@ -1,0 +1,11 @@
+Model,Accuracy (%)
+Logistic Regression,79.96
+Decision Tree,69.22
+Random Forest,80.21
+KNN,74.5
+SVM,79.97
+Naive Bayes,75.64
+Gradient Boosting,80.87
+XGBoost,81.09
+Extra Trees,79.63
+LightGBM,80.02

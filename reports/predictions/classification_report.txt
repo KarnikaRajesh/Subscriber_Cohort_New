@@ -1,0 +1,11 @@
+                   precision    recall  f1-score   support
+
+   Binge_Watchers       0.84      0.86      0.85      8468
+   Casual_Viewers       0.84      0.83      0.84      3684
+   Family_Viewers       0.78      0.78      0.78      4869
+Premium_Loyalists       0.78      0.78      0.78      6043
+      Sports_Fans       0.76      0.68      0.72      1208
+
+         accuracy                           0.81     24272
+        macro avg       0.80      0.79      0.79     24272
+     weighted avg       0.81      0.81      0.81     24272
